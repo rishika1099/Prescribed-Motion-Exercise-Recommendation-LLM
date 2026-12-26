@@ -1,3 +1,5 @@
+> **Archived.** This project is now part of [AI-Coach](https://github.com/rishika1099/AI-Coach), where it is developed further. Its code, results and history are in [`sources/Prescribed-Motion-Exercise-Recommendation-LLM`](https://github.com/rishika1099/AI-Coach/tree/main/sources/Prescribed-Motion-Exercise-Recommendation-LLM).
+
 # LLM Coaching App
 
 ## Live Demo
